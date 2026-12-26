@@ -49,6 +49,12 @@ nav
   text-decoration: none;
   font-size: 16px;
 }
+nav
+  ul
+  a:hover {
+  color: rgba(247, 247, 171, 0.653);
+  
+}
 .hero {
     min-height: 85vh;
     display: flex;
@@ -91,7 +97,7 @@ nav
     border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 18px;
     transition: background-color 0.3s ease;
 }
 
@@ -134,7 +140,7 @@ nav
     justify-content: flex-end;
     position: relative;
     overflow: hidden;
-
+    cursor: pointer;
     background-image: url("we");
 }
 .floor-card{
