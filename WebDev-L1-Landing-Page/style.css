@@ -119,26 +119,63 @@ nav
     display: flex;
     gap: 25px;
 }
-
 .service-card {
     flex: 1;
-    background-color: white;
+    min-height: 280px;
     padding: 35px 25px;
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    overflow: hidden;
+
+    background-image: url("we");
+}
+.floor-card{
+    background-image: url("/WebDev-L1-Landing-Page/images/floor-tiles.jpg");
 }
 
+.wall-card{
+    background-image: url("/WebDev-L1-Landing-Page/images/wall-tiling.jpg");
+}
+.bathroom-card{
+    background-image: url("/WebDev-L1-Landing-Page/images/bathroom-tiles.avif");
+}
+.service-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+.service-card h3,
+.service-card p {
+    position: relative;
+    z-index: 1;
+}
+.service-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
 .service-card h3 {
     font-size: 22px;
     margin-bottom: 15px;
-    color: #252525;
+    color: white;
 }
 
 .service-card p {
     font-size: 16px;
-    color: #666;
-}
-.about {
+    color: white;
+}.about {
     padding: 90px 8%;
     background-color: #252525;
     color: white;
@@ -252,4 +289,42 @@ footer {
     .contact h2 {
         font-size: 30px;
     }
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content h1 {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.hero-content p {
+    animation: fadeInUp 0.8s ease 0.3s both;
+}
+
+.hero-content .btn {
+    animation: fadeInUp 0.8s ease 0.6s both;
+}
+@keyframes imageReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.hero-image {
+    animation: imageReveal 1.2s ease 0.3s both;
 }
