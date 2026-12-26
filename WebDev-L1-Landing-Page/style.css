@@ -29,11 +29,7 @@ nav {
   align-items: center;
 }
 
-.logo {
-  color: #d6a85c;
-  font-size: 26px;
-  font-weight: bold;
-}
+
 
 nav
   ul {
@@ -54,6 +50,21 @@ nav
   a:hover {
   color: rgba(247, 247, 171, 0.653);
   
+}
+.logo img {
+    width: 100px;
+    display: block;
+    object-fit: contain;
+    cursor: pointer;
+     transition: transform 0.3s ease;
+}
+.logo {
+       display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+.logo a:hover img {
+    transform: scale(1.05);
 }
 .hero {
     min-height: 85vh;
@@ -333,4 +344,13 @@ footer {
 
 .hero-image {
     animation: imageReveal 1.2s ease 0.3s both;
+}
+@media (max-width: 768px) {
+    .logo img {
+        width: 80px;
+    }
+}
+.logo a {
+    text-decoration: none;
+    display: inline-block;
 }
