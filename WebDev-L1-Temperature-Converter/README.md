@@ -22,3 +22,6 @@ A simple and responsive temperature converter built with HTML, CSS, and JavaScri
 1. Download or clone this repository.
 2. Open the `WebDev-L1-Temperature-Converter` folder.
 3. Open `index.html` in your web browser.
+
+
+
